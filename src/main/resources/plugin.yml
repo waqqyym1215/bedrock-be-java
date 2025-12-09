@@ -1,0 +1,4 @@
+name: Bedrock-Be-Java
+main: com.waqqyy.bedrockbejava.BedrockBeJava
+version: 1.0.0
+api-version: '1.21'

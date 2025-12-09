@@ -1,0 +1,9 @@
+# Bedrock-Be-Java configuration (1.9 combat style)
+cooldown-scale: 0.9          # <1.0 = Bedrock allowed to attack slightly faster; 1.0 = normal Java
+knockback-multiplier: 1.0   # adjust to taste
+reach-limit: 3.0            # meters; blocks beyond this will be cancelled
+allow-crits: true
+shield-block-reduction: 0.6
+resource-pack:
+  enabled: false
+  url: ""
